@@ -22,7 +22,6 @@ You'll find small but useful programs — great for understanding **core syntax,
 
 ---
 
-## Projects Included
 
 
 
