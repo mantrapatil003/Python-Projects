@@ -24,18 +24,7 @@ You'll find small but useful programs — great for understanding **core syntax,
 
 ## Projects Included
 
-| No. | Project Name | Description |
-|-----|---------------|-------------|
-| 1️⃣ | 🎓 [Student Grade Calculator](student-grade-calculator/) | Calculate average grades and performance. |
-| 2️⃣ | ✨ [Random Quote Generator](random-quote-generator/) | Displays random motivational or funny quotes. |
-| 3️⃣ | ⚖️ [BMI Calculator](bmi-calculator/) | Computes Body Mass Index from height and weight. |
-| 4️⃣ | 📒 [Simple Contact Book](simple-contact-book/) | Store, search, and manage contacts easily. |
-| 5️⃣ | ⏱️ [Stopwatch / Timer](stopwatch-timer/) | Simple stopwatch and countdown timer. |
-| 6️⃣ | ⏰ [Alarm Clock](alarm-clock/) | Set alarms using Python’s `datetime` and `time` modules. |
-| 7️⃣ | ✅ [To-Do List](To-Do-list/) | Manage daily tasks with add/remove features. |
-| 8️⃣ | 🗂️ [File Organizer](file-organizer/) | Automatically sort files into folders by extension. |
-| 9️⃣ | 🔢 [Unit Converter](unit-converter/) | Convert between common measurement units. |
-| 🔟 | 🔊 [Document to Audio Converter](document-to-audio-converter/) | Convert text from documents (`.docx`) into spoken audio. |
+
 
 
 ---
